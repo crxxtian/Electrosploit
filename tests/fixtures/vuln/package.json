@@ -1,0 +1,10 @@
+{
+  "name": "vuln-fixture",
+  "version": "1.0.0",
+  "dependencies": {
+    "electron": "35.0.0"
+  },
+  "scripts": {
+    "start": "electron . --inspect=9229"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "electron-bounty-hunter",
+  "version": "0.1.0",
+  "description": "Deterministic Electron app security scanner for bug bounty workflows",
+  "type": "commonjs",
+  "bin": {
+    "ehunter": "src/cli.js"
+  },
+  "scripts": {
+    "scan": "node src/cli.js scan",
+    "audit": "node src/cli.js audit-app",
+    "probe": "node src/cli.js probe-debug",
+    "test": "node --test"
+  },
+  "keywords": [
+    "electron",
+    "security",
+    "bug-bounty",
+    "asar",
+    "scanner"
+  ],
+  "license": "MIT"
+}
